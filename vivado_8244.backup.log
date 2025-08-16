@@ -1,0 +1,93 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Jul 31 20:01:24 2025
+# Process ID         : 8244
+# Current directory  : B:/VLSI/RISC V
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent25200 B:\VLSI\RISC V\RISC V.xpr
+# Log file           : B:/VLSI/RISC V/vivado.log
+# Journal file       : B:/VLSI/RISC V\vivado.jou
+# Running On         : Inspire28
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16900 MB
+# Swap memory        : 1073 MB
+# Total Virtual      : 17973 MB
+# Available Virtual  : 9651 MB
+#-----------------------------------------------------------
+start_gui
+open_project {B:/VLSI/RISC V/RISC V.xpr}
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'B:/VLSI/RISC V/RISC V.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+set_property source_mgmt_mode DisplayOnly [current_project]
+reorder_files -fileset sim_1 -before {B:/VLSI/RISC V/RISC V.srcs/sim_1/new/risctest.txt} {{B:/VLSI/RISC V/RISC V.srcs/sim_1/new/risctest.txt}}
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'topmod_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'topmod_tb' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim/risctest.txt'
+INFO: [SIM-utils-43] Exported 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim/risctest.txt'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj topmod_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot topmod_tb_behav xil_defaultlib.topmod_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot topmod_tb_behav xil_defaultlib.topmod_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 5 differs from formal bit length 6 for port 'a1' [B:/VLSI/RISC V/RISC V.srcs/sources_1/new/datapath.sv:44]
+WARNING: [VRFC 10-3091] actual bit length 5 differs from formal bit length 6 for port 'a3' [B:/VLSI/RISC V/RISC V.srcs/sources_1/new/datapath.sv:45]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'B:/VLSI/RISC V/RISC V.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "topmod_tb_behav -key {Behavioral:sim_1:Functional:topmod_tb} -tclbatch {topmod_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source topmod_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Time: 10000 | DataAdr: xxxxxxxx | WriteData: xxxxxxxx | MemWrite: 0
+Time: 75000 | DataAdr: 00000000 | WriteData: xxxxxxxx | MemWrite: x
+$stop called at time : 110 ns : File "B:/VLSI/RISC V/RISC V.srcs/sim_1/new/topmod_tb.sv" Line 57
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'topmod_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 1280.352 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 31 20:04:35 2025...

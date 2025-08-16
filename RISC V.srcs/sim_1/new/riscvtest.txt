@@ -1,0 +1,7 @@
+# Memory file for RISC-V processor
+# Address    Instruction (Hex)
+0x00000000   0x00A00533   # add x10, x0, x10 (R-type)
+0x00000004   0x00B50533   # sub x10, x10, x11 (R-type)
+0x00000008   0x00400083   # lw x1, 4(x0) (Load Word)
+0x0000000C   0x00502023   # sw x5, 4(x0) (Store Word)
+0x00000010   0xFE000EE3   # beq x0, x0, -4 (Branch Equal)
